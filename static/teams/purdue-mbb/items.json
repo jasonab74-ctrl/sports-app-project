@@ -1,8 +1,32 @@
 {
   "team": "purdue-mbb",
-  "updated": "2026-11-30T02:49:26.563280+00:00",
+  "updated": "2026-11-30T12:49:23.095984+00:00",
   "count": 20,
   "items": [
+    {
+      "id": "1cb710bfb46f",
+      "source": "Purdue Athletics MBB",
+      "title": "Coach Dave Shondell NCAA Tournament Selection Reaction | Purdue Volleyball",
+      "url": "https://purduesports.com/news/2026/11/29/coach-dave-shondell-ncaa-tournament-selection-reaction-purdue-volleyball",
+      "summary": "",
+      "date": "2026-11-30T01:49:55+00:00"
+    },
+    {
+      "id": "0cb2815331eb",
+      "source": "Purdue Athletics MBB",
+      "title": "Addy Tindall NCAA Tournament Selection Reaction | Purdue Volleyball",
+      "url": "https://purduesports.com/news/2026/11/29/addy-tindall-ncaa-tournament-selection-reaction-purdue-volleyball",
+      "summary": "",
+      "date": "2026-11-30T01:44:51+00:00"
+    },
+    {
+      "id": "57f6cb4b7b77",
+      "source": "Purdue Athletics MBB",
+      "title": "Ryan McAleer NCAA Tournament Selection Reaction | Purdue Volleyball",
+      "url": "https://purduesports.com/news/2026/11/29/ryan-mcaleer-ncaa-tournament-selection-reaction-purdue-volleyball",
+      "summary": "",
+      "date": "2026-11-30T01:42:27+00:00"
+    },
     {
       "id": "f08971531e40",
       "source": "Purdue Athletics MBB",
@@ -138,30 +162,6 @@
       "url": "https://purduesports.com/news/2026/11/24/purdue-falls-to-depaul-in-fort-myers-tip-off",
       "summary": "",
       "date": "2026-11-25T01:54:40+00:00"
-    },
-    {
-      "id": "d9e17c94243c",
-      "source": "Purdue Athletics MBB",
-      "title": "#12/5 Purdue Falls to #1/1 Nebraska in Four Frames",
-      "url": "https://purduesports.com/news/2026/11/24/125-purdue-falls-to-11-nebraska-in-four-frames",
-      "summary": "",
-      "date": "2026-11-25T01:51:00+00:00"
-    },
-    {
-      "id": "3ad249309139",
-      "source": "Purdue Athletics MBB",
-      "title": "10 Records Fall as 43 Boilers Score at Ohio State Invite",
-      "url": "https://purduesports.com/news/2026/11/24/10-records-fall-as-43-boilers-score-at-ohio-state-invite",
-      "summary": "Nine Boilermakers scored in three individual events at the midseason mega meet",
-      "date": "2026-11-24T22:48:49+00:00"
-    },
-    {
-      "id": "3906fbe75433",
-      "source": "Purdue Athletics MBB",
-      "title": "Purdue Stories: The Sacrifice Behind Fame Ijeboi's Success",
-      "url": "https://purduesports.com/news/2026/11/24/purdue-stories-the-sacrifice-behind-fame-ijebois-success",
-      "summary": "",
-      "date": "2026-11-24T19:36:30+00:00"
     }
   ]
 }
