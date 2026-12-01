@@ -1,8 +1,48 @@
 {
   "team": "purdue-mbb",
-  "updated": "2026-11-30T12:49:23.095984+00:00",
+  "updated": "2026-12-01T03:27:08.968999+00:00",
   "count": 20,
   "items": [
+    {
+      "id": "1ae233f7b980",
+      "source": "Purdue Athletics MBB",
+      "title": "4-Seeded Purdue Defeats 1-Seeded Ohio State to Advance to Elite 8",
+      "url": "https://purduesports.com/news/2026/11/30/4-seeded-purdue-defeats-1-seeded-ohio-state-to-advance-to-elite-8",
+      "summary": "",
+      "date": "2026-12-01T02:20:00+00:00"
+    },
+    {
+      "id": "6663111d53ba",
+      "source": "Purdue Athletics MBB",
+      "title": "Coach Matt Painter Media Session | Purdue Men's Basketball",
+      "url": "https://purduesports.com/news/2026/11/30/coach-matt-painter-media-session-purdue-mens-basketball-6",
+      "summary": "",
+      "date": "2026-11-30T19:19:22+00:00"
+    },
+    {
+      "id": "9066173f1f5f",
+      "source": "Purdue Athletics MBB",
+      "title": "C.J. Cox Media Session | Purdue Men's Basketball",
+      "url": "https://purduesports.com/news/2026/11/30/cj-cox-media-session-purdue-mens-basketball-1",
+      "summary": "",
+      "date": "2026-11-30T19:17:52+00:00"
+    },
+    {
+      "id": "3f34db5280ad",
+      "source": "Purdue Athletics MBB",
+      "title": "Jack Benter Media Session | Purdue Men's Basketball",
+      "url": "https://purduesports.com/news/2026/11/30/jack-benter-media-session-purdue-mens-basketball-2",
+      "summary": "",
+      "date": "2026-11-30T19:15:54+00:00"
+    },
+    {
+      "id": "b21b09c5d89d",
+      "source": "Purdue Athletics MBB",
+      "title": "Purdue Opens Big Ten Play Tuesday vs. Iowa",
+      "url": "https://purduesports.com/news/2026/11/30/purdue-opens-big-ten-play-tuesday-vs-iowa",
+      "summary": "",
+      "date": "2026-11-30T19:15:00+00:00"
+    },
     {
       "id": "1cb710bfb46f",
       "source": "Purdue Athletics MBB",
@@ -122,46 +162,6 @@
       "url": "https://purduesports.com/news/2026/11/25/3s-company-as-part-of-trifecta-of-big-ten-weekly-honors",
       "summary": "Worobel, Bissett & Mallard all recognized for the third time this fall",
       "date": "2026-11-25T21:42:00+00:00"
-    },
-    {
-      "id": "973cd890e70b",
-      "source": "Purdue Athletics MBB",
-      "title": "Coach Katie Gearlds Postgame Press Conference vs. Murray State | Purdue Women's Basketball",
-      "url": "https://purduesports.com/news/2026/11/25/coach-katie-gearlds-postgame-press-conference-vs-murray-state-purdue-womens-basketball",
-      "summary": "",
-      "date": "2026-11-25T20:13:12+00:00"
-    },
-    {
-      "id": "80f9875544d6",
-      "source": "Purdue Athletics MBB",
-      "title": "Players' Postgame Press Conference vs. Murray State | Purdue Women's Basketball",
-      "url": "https://purduesports.com/news/2026/11/25/players-postgame-press-conference-vs-murray-state-purdue-womens-basketball",
-      "summary": "",
-      "date": "2026-11-25T20:12:39+00:00"
-    },
-    {
-      "id": "e73e04b4d1fb",
-      "source": "Purdue Athletics MBB",
-      "title": "Highlights: Purdue 110, Murray State 106 2OT | Purdue Women's Basketball",
-      "url": "https://purduesports.com/news/2026/11/25/highlights-purdue-110-murray-state-106-2ot-purdue-womens-basketball",
-      "summary": "",
-      "date": "2026-11-25T19:39:35+00:00"
-    },
-    {
-      "id": "eeacd3ed0111",
-      "source": "Purdue Athletics MBB",
-      "title": "Purdue MBB Photo Gallery vs. DePaul",
-      "url": "https://purduesports.com/news/2026/11/24/purdue-mbb-photo-gallery-vs-depaul",
-      "summary": "",
-      "date": "2026-11-25T03:41:26+00:00"
-    },
-    {
-      "id": "23c059844bb9",
-      "source": "Purdue Athletics MBB",
-      "title": "Purdue Falls to DePaul in Fort Myers Tip-off",
-      "url": "https://purduesports.com/news/2026/11/24/purdue-falls-to-depaul-in-fort-myers-tip-off",
-      "summary": "",
-      "date": "2026-11-25T01:54:40+00:00"
     }
   ]
 }
