@@ -1,8 +1,24 @@
 {
   "team": "purdue-mbb",
-  "updated": "2026-12-01T03:27:08.968999+00:00",
+  "updated": "2026-12-01T21:47:45.770505+00:00",
   "count": 20,
   "items": [
+    {
+      "id": "79720c990cfa",
+      "source": "Purdue Athletics MBB",
+      "title": "Highlights: #4 Purdue 4, #1 Ohio State 3",
+      "url": "https://purduesports.com/news/2026/12/01/highlights-4-purdue-4-1-ohio-state-3",
+      "summary": "",
+      "date": "2026-12-01T15:55:23+00:00"
+    },
+    {
+      "id": "c7821e5cad11",
+      "source": "Purdue Athletics MBB",
+      "title": "Will Roberts Named Purdue Soccer Head Coach",
+      "url": "https://purduesports.com/news/2026/12/01/will-roberts-named-purdue-soccer-head-coach",
+      "summary": "",
+      "date": "2026-12-01T13:07:00+00:00"
+    },
     {
       "id": "1ae233f7b980",
       "source": "Purdue Athletics MBB",
@@ -76,9 +92,9 @@
       "date": "2026-11-30T00:01:00+00:00"
     },
     {
-      "id": "bf28f559fdae",
+      "id": "4e3539d9c85a",
       "source": "Purdue Athletics MBB",
-      "title": "Purdue win vs UT Martin 261129",
+      "title": "Purdue Win vs. UT Martin Photo Gallery",
       "url": "https://purduesports.com/news/2026/11/29/purdue-win-vs-ut-martin-261129",
       "summary": "",
       "date": "2026-11-29T20:36:40+00:00"
@@ -146,22 +162,6 @@
       "url": "https://purduesports.com/news/2026/11/27/ramos-sabatello-to-compete-at-raf-15",
       "summary": "The former Boilermakers will compete on the national stage.",
       "date": "2026-11-27T17:16:24+00:00"
-    },
-    {
-      "id": "6657022df1d8",
-      "source": "Purdue Athletics MBB",
-      "title": "Purdue MBB Photo Gallery vs. Oklahoma",
-      "url": "https://purduesports.com/news/2026/11/26/purdue-mbb-photo-gallery-vs-oklahoma",
-      "summary": "",
-      "date": "2026-11-26T23:10:03+00:00"
-    },
-    {
-      "id": "baa1685eead3",
-      "source": "Purdue Athletics MBB",
-      "title": "3's Company for Purdue's Trifecta of Big Ten Weekly Honors",
-      "url": "https://purduesports.com/news/2026/11/25/3s-company-as-part-of-trifecta-of-big-ten-weekly-honors",
-      "summary": "Worobel, Bissett & Mallard all recognized for the third time this fall",
-      "date": "2026-11-25T21:42:00+00:00"
     }
   ]
 }
