@@ -1,8 +1,48 @@
 {
   "team": "purdue-mbb",
-  "updated": "2026-12-02T17:11:31.940920+00:00",
+  "updated": "2026-12-03T18:58:36.434376+00:00",
   "count": 20,
   "items": [
+    {
+      "id": "10747cca5e4b",
+      "source": "Purdue Athletics MBB",
+      "title": "VETERAN COACH TODD GRAHAM NAMED DEFENSIVE COORDINATOR FOR PURDUE FOOTBALL",
+      "url": "https://purduesports.com/news/2026/12/03/veteran-coach-todd-graham-named-defensive-coordinator-for-purdue-football",
+      "summary": "",
+      "date": "2026-12-03T15:00:00+00:00"
+    },
+    {
+      "id": "a6d0b930240f",
+      "source": "Purdue Athletics MBB",
+      "title": "Coach Barry Odom National Signing Day Press Conference | Purdue Football",
+      "url": "https://purduesports.com/news/2026/12/02/coach-barry-odom-national-signing-day-press-conference-purdue-football",
+      "summary": "",
+      "date": "2026-12-02T21:20:45+00:00"
+    },
+    {
+      "id": "9c3e8103e5ea",
+      "source": "Purdue Athletics MBB",
+      "title": "Purdue Announces 2026-27 Indoor Track & Field Schedule",
+      "url": "https://purduesports.com/news/2026/12/02/purdue-announces-2026-27-indoor-track-and-field-schedule",
+      "summary": "",
+      "date": "2026-12-02T21:00:00+00:00"
+    },
+    {
+      "id": "a6e91857fe5f",
+      "source": "Purdue Athletics MBB",
+      "title": "Purdue Legend Walter Jordan Address Mackey Arena Crowd",
+      "url": "https://purduesports.com/news/2026/12/02/purdue-legend-walter-jordan-address-mackey-arena-crowd",
+      "summary": "",
+      "date": "2026-12-02T19:59:30+00:00"
+    },
+    {
+      "id": "dad170aeff20",
+      "source": "Purdue Athletics MBB",
+      "title": "#17 Purdue Set For 29th Trip to Cliff Keen Las Vegas Invite",
+      "url": "https://purduesports.com/news/2026/12/02/17-purdue-set-for-29th-trip-to-cliff-keen-las-vegas-invite",
+      "summary": "Nine Boilermakers are ready to take on the premier in-season college wrestling tournament.",
+      "date": "2026-12-02T16:45:41+00:00"
+    },
     {
       "id": "edb7e035fb68",
       "source": "Purdue Athletics MBB",
@@ -122,46 +162,6 @@
       "url": "https://purduesports.com/news/2026/11/29/purdue-win-vs-ut-martin-261129",
       "summary": "",
       "date": "2026-11-29T20:36:40+00:00"
-    },
-    {
-      "id": "7eb321802869",
-      "source": "Purdue Athletics MBB",
-      "title": "Coach Katie Gearlds Postgame Press Conference vs. UT-Martin | Purdue Women's Basketball",
-      "url": "https://purduesports.com/news/2026/11/29/coach-katie-gearlds-postgame-press-conference-vs-ut-martin-purdue-womens-basketball",
-      "summary": "",
-      "date": "2026-11-29T19:29:17+00:00"
-    },
-    {
-      "id": "3dc6bd16c33f",
-      "source": "Purdue Athletics MBB",
-      "title": "Players' Postgame Press Conference vs. UT-Martin | Purdue Women's Basketball",
-      "url": "https://purduesports.com/news/2026/11/29/players-postgame-press-conference-vs-ut-martin-purdue-womens-basketball",
-      "summary": "",
-      "date": "2026-11-29T19:26:31+00:00"
-    },
-    {
-      "id": "f8b60507c931",
-      "source": "Purdue Athletics MBB",
-      "title": "Highlights: Purdue 85, UT Martin 67 | Purdue Women's Basketball",
-      "url": "https://purduesports.com/news/2026/11/29/highlights-purdue-85-ut-martin-67-purdue-womens-basketball",
-      "summary": "",
-      "date": "2026-11-29T19:08:26+00:00"
-    },
-    {
-      "id": "1f30ac1c99ae",
-      "source": "Purdue Athletics MBB",
-      "title": "Purdue Stays Perfect at Home with Win Over UT Martin",
-      "url": "https://purduesports.com/news/2026/11/29/purdue-stays-perfect-at-home-with-win-over-ut-martin",
-      "summary": "",
-      "date": "2026-11-29T14:48:58+00:00"
-    },
-    {
-      "id": "b615ecc4a031",
-      "source": "Purdue Athletics MBB",
-      "title": "Purdue Closes Season With Loss at #14 Indiana",
-      "url": "https://purduesports.com/news/2026/11/28/purdue-closes-season-with-loss-at-14-indiana",
-      "summary": "",
-      "date": "2026-11-29T03:42:14+00:00"
     }
   ]
 }
