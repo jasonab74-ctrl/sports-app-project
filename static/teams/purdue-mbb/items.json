@@ -1,6 +1,6 @@
 {
   "team": "purdue-mbb",
-  "updated": "2026-12-05T09:40:15.516468+00:00",
+  "updated": "2026-12-05T18:34:30.154189+00:00",
   "count": 20,
   "items": [
     {
@@ -124,14 +124,6 @@
       "date": "2026-12-02T19:59:30+00:00"
     },
     {
-      "id": "dad170aeff20",
-      "source": "Purdue Athletics MBB",
-      "title": "#17 Purdue Set For 29th Trip to Cliff Keen Las Vegas Invite",
-      "url": "https://purduesports.com/news/2026/12/02/17-purdue-set-for-29th-trip-to-cliff-keen-las-vegas-invite",
-      "summary": "Nine Boilermakers are ready to take on the premier in-season college wrestling tournament.",
-      "date": "2026-12-02T16:45:41+00:00"
-    },
-    {
       "id": "edb7e035fb68",
       "source": "Purdue Athletics MBB",
       "title": "2027 Purdue Football National Signing Day Central",
@@ -162,6 +154,14 @@
       "url": "https://purduesports.com/news/2026/12/01/purdue-mbb-photo-gallery-vs-iowa",
       "summary": "",
       "date": "2026-12-02T02:00:00+00:00"
+    },
+    {
+      "id": "79720c990cfa",
+      "source": "Purdue Athletics MBB",
+      "title": "Highlights: #4 Purdue 4, #1 Ohio State 3",
+      "url": "https://purduesports.com/news/2026/12/01/highlights-4-purdue-4-1-ohio-state-3",
+      "summary": "",
+      "date": "2026-12-01T15:55:23+00:00"
     }
   ]
 }
