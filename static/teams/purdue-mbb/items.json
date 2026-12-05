@@ -1,8 +1,40 @@
 {
   "team": "purdue-mbb",
-  "updated": "2026-12-04T18:37:09.920190+00:00",
+  "updated": "2026-12-05T01:29:25.957790+00:00",
   "count": 20,
   "items": [
+    {
+      "id": "8bc938223dc2",
+      "source": "Purdue Athletics MBB",
+      "title": "Coach Matt Painter Media Session | Purdue Men's Basketball",
+      "url": "https://purduesports.com/news/2026/12/04/coach-matt-painter-media-session-purdue-mens-basketball-7",
+      "summary": "",
+      "date": "2026-12-04T19:59:58+00:00"
+    },
+    {
+      "id": "84fdde7983fb",
+      "source": "Purdue Athletics MBB",
+      "title": "Coach Katie Gearlds Media Session | Purdue Women's Basketball",
+      "url": "https://purduesports.com/news/2026/12/04/coach-katie-gearlds-media-session-purdue-womens-basketball-3",
+      "summary": "",
+      "date": "2026-12-04T19:58:24+00:00"
+    },
+    {
+      "id": "e83cc618a939",
+      "source": "Purdue Athletics MBB",
+      "title": "Omer Mayer Media Session | Purdue Men's Basketball",
+      "url": "https://purduesports.com/news/2026/12/04/omer-mayer-media-session-purdue-mens-basketball-4",
+      "summary": "",
+      "date": "2026-12-04T19:57:04+00:00"
+    },
+    {
+      "id": "1700038eb9b6",
+      "source": "Purdue Athletics MBB",
+      "title": "Gicarri Harris Media Session | Purdue Men's Basketball",
+      "url": "https://purduesports.com/news/2026/12/04/gicarri-harris-media-session-purdue-mens-basketball-2",
+      "summary": "",
+      "date": "2026-12-04T19:55:41+00:00"
+    },
     {
       "id": "d8f640d3b8e7",
       "source": "Purdue Athletics MBB",
@@ -10,6 +42,14 @@
       "url": "https://purduesports.com/news/2026/12/04/purdue-travels-to-iowa-state-for-non-conference-road-contest",
       "summary": "",
       "date": "2026-12-04T17:00:45+00:00"
+    },
+    {
+      "id": "5618de79939e",
+      "source": "Purdue Athletics MBB",
+      "title": "Men Back in Madison for B1G Dual with Badgers",
+      "url": "https://purduesports.com/news/2026/12/04/men-back-in-madison-for-b1g-dual-with-badgers",
+      "summary": "Boilermakers make their third trip to Wisconsin in a year's time",
+      "date": "2026-12-04T15:56:00+00:00"
     },
     {
       "id": "9859d0a8717a",
@@ -122,46 +162,6 @@
       "url": "https://purduesports.com/news/2026/12/01/will-roberts-named-purdue-soccer-head-coach",
       "summary": "",
       "date": "2026-12-01T13:07:00+00:00"
-    },
-    {
-      "id": "1ae233f7b980",
-      "source": "Purdue Athletics MBB",
-      "title": "4-Seeded Purdue Defeats 1-Seeded Ohio State to Advance to Elite 8",
-      "url": "https://purduesports.com/news/2026/11/30/4-seeded-purdue-defeats-1-seeded-ohio-state-to-advance-to-elite-8",
-      "summary": "",
-      "date": "2026-12-01T02:20:00+00:00"
-    },
-    {
-      "id": "6663111d53ba",
-      "source": "Purdue Athletics MBB",
-      "title": "Coach Matt Painter Media Session | Purdue Men's Basketball",
-      "url": "https://purduesports.com/news/2026/11/30/coach-matt-painter-media-session-purdue-mens-basketball-6",
-      "summary": "",
-      "date": "2026-11-30T19:19:22+00:00"
-    },
-    {
-      "id": "9066173f1f5f",
-      "source": "Purdue Athletics MBB",
-      "title": "C.J. Cox Media Session | Purdue Men's Basketball",
-      "url": "https://purduesports.com/news/2026/11/30/cj-cox-media-session-purdue-mens-basketball-1",
-      "summary": "",
-      "date": "2026-11-30T19:17:52+00:00"
-    },
-    {
-      "id": "3f34db5280ad",
-      "source": "Purdue Athletics MBB",
-      "title": "Jack Benter Media Session | Purdue Men's Basketball",
-      "url": "https://purduesports.com/news/2026/11/30/jack-benter-media-session-purdue-mens-basketball-2",
-      "summary": "",
-      "date": "2026-11-30T19:15:54+00:00"
-    },
-    {
-      "id": "1cb710bfb46f",
-      "source": "Purdue Athletics MBB",
-      "title": "Coach Dave Shondell NCAA Tournament Selection Reaction | Purdue Volleyball",
-      "url": "https://purduesports.com/news/2026/11/29/coach-dave-shondell-ncaa-tournament-selection-reaction-purdue-volleyball",
-      "summary": "",
-      "date": "2026-11-30T01:49:55+00:00"
     }
   ]
 }
