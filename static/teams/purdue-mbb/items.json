@@ -1,12 +1,20 @@
 {
   "team": "purdue-mbb",
-  "updated": "2026-12-08T06:10:35.346407+00:00",
+  "updated": "2026-12-08T18:54:12.407298+00:00",
   "count": 20,
   "items": [
     {
-      "id": "a253564fcdeb",
+      "id": "8c4cd347d305",
       "source": "Purdue Athletics MBB",
-      "title": "Purdue Battles Wisconsin in Big Ten Battle",
+      "title": "8 Boilermakers Earn All-Big Ten Honors",
+      "url": "https://purduesports.com/news/2026/12/08/8-boilermakers-earn-all-big-ten-honors",
+      "summary": "",
+      "date": "2026-12-08T18:00:00+00:00"
+    },
+    {
+      "id": "5c621defb611",
+      "source": "Purdue Athletics MBB",
+      "title": "Purdue Visits Wisconsin in Big Ten Battle",
       "url": "https://purduesports.com/news/2026/12/07/purdue-battles-wisconsin-in-big-ten-battle",
       "summary": "",
       "date": "2026-12-07T16:41:17+00:00"
@@ -154,14 +162,6 @@
       "url": "https://purduesports.com/news/2026/12/03/veteran-coach-todd-graham-named-defensive-coordinator-for-purdue-football",
       "summary": "",
       "date": "2026-12-03T15:00:00+00:00"
-    },
-    {
-      "id": "a6d0b930240f",
-      "source": "Purdue Athletics MBB",
-      "title": "Coach Barry Odom National Signing Day Press Conference | Purdue Football",
-      "url": "https://purduesports.com/news/2026/12/02/coach-barry-odom-national-signing-day-press-conference-purdue-football",
-      "summary": "",
-      "date": "2026-12-02T21:20:45+00:00"
     }
   ]
 }
