@@ -1,8 +1,16 @@
 {
   "team": "purdue-mbb",
-  "updated": "2026-12-07T18:11:02.934553+00:00",
+  "updated": "2026-12-08T06:10:35.346407+00:00",
   "count": 20,
   "items": [
+    {
+      "id": "a253564fcdeb",
+      "source": "Purdue Athletics MBB",
+      "title": "Purdue Battles Wisconsin in Big Ten Battle",
+      "url": "https://purduesports.com/news/2026/12/07/purdue-battles-wisconsin-in-big-ten-battle",
+      "summary": "",
+      "date": "2026-12-07T16:41:17+00:00"
+    },
     {
       "id": "abf82b8a9716",
       "source": "Purdue Athletics MBB",
@@ -48,7 +56,7 @@
       "source": "Purdue Athletics MBB",
       "title": "#17 Purdue Puts 3 On Podium, Places 9th at CKLV",
       "url": "https://purduesports.com/news/2026/12/05/17-purdue-puts-3-on-podium-places-9th-at-cklv",
-      "summary": "No. 2 Joey Blaze battled Nebraska's No. 5 Meyer Shapiro into overtime in the CKLV finals.",
+      "summary": "No. 2 Joey Blaze battled Nebraska's No. 5 Meyer Shapiro into overtime in the Cliff Keen Las Vegas finals.",
       "date": "2026-12-06T02:13:41+00:00"
     },
     {
@@ -154,14 +162,6 @@
       "url": "https://purduesports.com/news/2026/12/02/coach-barry-odom-national-signing-day-press-conference-purdue-football",
       "summary": "",
       "date": "2026-12-02T21:20:45+00:00"
-    },
-    {
-      "id": "9c3e8103e5ea",
-      "source": "Purdue Athletics MBB",
-      "title": "Purdue Announces 2026-27 Indoor Track & Field Schedule",
-      "url": "https://purduesports.com/news/2026/12/02/purdue-announces-2026-27-indoor-track-and-field-schedule",
-      "summary": "",
-      "date": "2026-12-02T21:00:00+00:00"
     }
   ]
 }
