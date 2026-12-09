@@ -1,8 +1,32 @@
 {
   "team": "purdue-mbb",
-  "updated": "2026-12-09T03:58:36.768007+00:00",
+  "updated": "2026-12-09T17:43:27.985642+00:00",
   "count": 20,
   "items": [
+    {
+      "id": "26d0c13cadc2",
+      "source": "Purdue Athletics MBB",
+      "title": "Purdue's Education Game Set for Thursday Against Central Michigan",
+      "url": "https://purduesports.com/news/2026/12/09/purdues-education-game-set-for-thursday-against-central-michigan",
+      "summary": "",
+      "date": "2026-12-09T16:49:55+00:00"
+    },
+    {
+      "id": "7b1f366b00ff",
+      "source": "Purdue Athletics MBB",
+      "title": "Purdue Tops Wisconsin for Big Ten Road Win",
+      "url": "https://purduesports.com/news/2026/12/09/purdue-tops-wisconsin-for-big-ten-road-win",
+      "summary": "",
+      "date": "2026-12-09T05:13:00+00:00"
+    },
+    {
+      "id": "eea130595a61",
+      "source": "Purdue Athletics MBB",
+      "title": "Purdue To Host Boilermaker Duals Tri-Meet on Saturday",
+      "url": "https://purduesports.com/news/2026/12/08/purdue-to-host-boilermaker-duals-tri-meet-on-saturday",
+      "summary": "The Boilermakers will host Chattanooga and Central Michigan in Holloway Gymnasium.",
+      "date": "2026-12-09T01:44:06+00:00"
+    },
     {
       "id": "6194a4607493",
       "source": "Purdue Athletics MBB",
@@ -18,14 +42,6 @@
       "url": "https://purduesports.com/news/2026/12/08/8-boilermakers-earn-all-big-ten-honors",
       "summary": "",
       "date": "2026-12-08T18:00:00+00:00"
-    },
-    {
-      "id": "5c621defb611",
-      "source": "Purdue Athletics MBB",
-      "title": "Purdue Visits Wisconsin in Big Ten Battle",
-      "url": "https://purduesports.com/news/2026/12/07/purdue-battles-wisconsin-in-big-ten-battle",
-      "summary": "",
-      "date": "2026-12-07T16:41:17+00:00"
     },
     {
       "id": "abf82b8a9716",
@@ -146,22 +162,6 @@
       "url": "https://purduesports.com/news/2026/12/04/omer-mayer-media-session-purdue-mens-basketball-4",
       "summary": "",
       "date": "2026-12-04T19:57:04+00:00"
-    },
-    {
-      "id": "1700038eb9b6",
-      "source": "Purdue Athletics MBB",
-      "title": "Gicarri Harris Media Session | Purdue Men's Basketball",
-      "url": "https://purduesports.com/news/2026/12/04/gicarri-harris-media-session-purdue-mens-basketball-2",
-      "summary": "",
-      "date": "2026-12-04T19:55:41+00:00"
-    },
-    {
-      "id": "987bfe61c845",
-      "source": "Purdue Athletics MBB",
-      "title": "Purdue Adds NJCAA National Champion Ahead of 2026-27 Season",
-      "url": "https://purduesports.com/news/2026/12/03/purdue-adds-njcaa-national-champion-ahead-of-2026-27-season",
-      "summary": "",
-      "date": "2026-12-03T21:00:00+00:00"
     }
   ]
 }
