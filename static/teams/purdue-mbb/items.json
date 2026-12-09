@@ -1,8 +1,16 @@
 {
   "team": "purdue-mbb",
-  "updated": "2026-12-08T18:54:12.407298+00:00",
+  "updated": "2026-12-09T03:58:36.768007+00:00",
   "count": 20,
   "items": [
+    {
+      "id": "6194a4607493",
+      "source": "Purdue Athletics MBB",
+      "title": "10 Boilermakers in the Mix as Winter Nationals Return to Midland",
+      "url": "https://purduesports.com/news/2026/12/08/10-boilermakers-in-the-mix-as-winter-nationals-return-to-midland",
+      "summary": "USA Diving Winter Nationals to feature individual events Dec. 11-13 and synchro Dec. 14-15.",
+      "date": "2026-12-08T22:46:45+00:00"
+    },
     {
       "id": "8c4cd347d305",
       "source": "Purdue Athletics MBB",
@@ -154,14 +162,6 @@
       "url": "https://purduesports.com/news/2026/12/03/purdue-adds-njcaa-national-champion-ahead-of-2026-27-season",
       "summary": "",
       "date": "2026-12-03T21:00:00+00:00"
-    },
-    {
-      "id": "dbdf94e6bfb9",
-      "source": "Purdue Athletics MBB",
-      "title": "Veteran Coach Todd Graham Named Defensive Coordinator for Purdue Football",
-      "url": "https://purduesports.com/news/2026/12/03/veteran-coach-todd-graham-named-defensive-coordinator-for-purdue-football",
-      "summary": "",
-      "date": "2026-12-03T15:00:00+00:00"
     }
   ]
 }
