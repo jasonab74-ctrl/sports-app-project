@@ -1,15 +1,63 @@
 {
   "team": "purdue-mbb",
-  "updated": "2026-12-10T07:17:00.959236+00:00",
+  "updated": "2026-12-11T00:28:28.819154+00:00",
   "count": 20,
   "items": [
     {
-      "id": "26d0c13cadc2",
+      "id": "8bf4a52b9b18",
       "source": "Purdue Athletics MBB",
-      "title": "Purdue's Education Game Set for Thursday Against Central Michigan",
-      "url": "https://purduesports.com/news/2026/12/09/purdues-education-game-set-for-thursday-against-central-michigan",
+      "title": "Head Coach Matt Painter Media Session | Tennessee Preview",
+      "url": "https://purduesports.com/news/2026/12/10/head-coach-matt-painter-media-session-tennessee-preview",
       "summary": "",
-      "date": "2026-12-09T16:49:55+00:00"
+      "date": "2026-12-10T23:08:42+00:00"
+    },
+    {
+      "id": "e42ea7ffde40",
+      "source": "Purdue Athletics MBB",
+      "title": "Boilermakers Win vs Central Michigan Photo Gallery",
+      "url": "https://purduesports.com/news/2026/12/10/boilermakers-win-vs-central-michigan-photo-gallery",
+      "summary": "",
+      "date": "2026-12-10T19:58:51+00:00"
+    },
+    {
+      "id": "6d7a8390d6dd",
+      "source": "Purdue Athletics MBB",
+      "title": "Highlights: Purdue 73, Central Michigan 61 | Purdue Women's Basketabll",
+      "url": "https://purduesports.com/news/2026/12/10/highlights-purdue-73-central-michigan-61-purdue-womens-basketabll",
+      "summary": "",
+      "date": "2026-12-10T18:56:54+00:00"
+    },
+    {
+      "id": "abcd1249fe3f",
+      "source": "Purdue Athletics MBB",
+      "title": "Coach Katie Gearlds Postgame Press Conference vs. Central Michigan | Purdue Women's Basketball",
+      "url": "https://purduesports.com/news/2026/12/10/coach-katie-gearlds-postgame-press-conference-vs-central-michigan-purdue-womens-basketball",
+      "summary": "",
+      "date": "2026-12-10T18:46:43+00:00"
+    },
+    {
+      "id": "6a60c292a972",
+      "source": "Purdue Athletics MBB",
+      "title": "Players' Postgame Press Conference vs. Central Michigan | Purdue Women's Basketball",
+      "url": "https://purduesports.com/news/2026/12/10/players-postgame-press-conference-vs-central-michigan-purdue-womens-basketball",
+      "summary": "",
+      "date": "2026-12-10T18:43:17+00:00"
+    },
+    {
+      "id": "d09d63fd407c",
+      "source": "Purdue Athletics MBB",
+      "title": "Purdue Hosts #17 Tennessee in Friday Night Showdown",
+      "url": "https://purduesports.com/news/2026/12/10/purdue-hosts-17-tennessee-in-friday-night-showdown",
+      "summary": "",
+      "date": "2026-12-10T18:26:25+00:00"
+    },
+    {
+      "id": "43963d0cd5f0",
+      "source": "Purdue Athletics MBB",
+      "title": "Wickstrom Tallies 26 in Purdue's Education Day Win Over Central Michigan",
+      "url": "https://purduesports.com/news/2026/12/10/wickstrom-tallies-26-in-purdues-education-day-win-over-central-michigan",
+      "summary": "",
+      "date": "2026-12-10T17:35:58+00:00"
     },
     {
       "id": "7b1f366b00ff",
@@ -114,54 +162,6 @@
       "url": "https://purduesports.com/news/2026/12/05/purdue-sweeps-diving-sprint-free-relays-in-win-at-wisconsin",
       "summary": "Lukas Biller resets freshman record in 1000 free again while winning the event",
       "date": "2026-12-06T00:04:00+00:00"
-    },
-    {
-      "id": "bb8575b88e66",
-      "source": "Purdue Athletics MBB",
-      "title": "NCAA Tournament First Round Postgame Press Conference | Purdue Volleyball",
-      "url": "https://purduesports.com/news/2026/12/04/ncaa-tournament-first-round-postgame-press-conference-purdue-volleyball",
-      "summary": "",
-      "date": "2026-12-05T03:21:49+00:00"
-    },
-    {
-      "id": "c9883415103e",
-      "source": "Purdue Athletics MBB",
-      "title": "Purdue Earns 3 Victories in Season Opener",
-      "url": "https://purduesports.com/news/2026/12/04/purdue-earns-3-victories-in-season-opener",
-      "summary": "",
-      "date": "2026-12-05T01:27:13+00:00"
-    },
-    {
-      "id": "ccc7c17ee5a2",
-      "source": "Purdue Athletics MBB",
-      "title": "#12/4 Purdue Defeats American to Advance to NCAA 2nd Round",
-      "url": "https://purduesports.com/news/2026/12/04/124-purdue-defeats-american-to-advance-to-ncaa-2nd-round",
-      "summary": "",
-      "date": "2026-12-05T00:38:37+00:00"
-    },
-    {
-      "id": "8bc938223dc2",
-      "source": "Purdue Athletics MBB",
-      "title": "Coach Matt Painter Media Session | Purdue Men's Basketball",
-      "url": "https://purduesports.com/news/2026/12/04/coach-matt-painter-media-session-purdue-mens-basketball-7",
-      "summary": "",
-      "date": "2026-12-04T19:59:58+00:00"
-    },
-    {
-      "id": "84fdde7983fb",
-      "source": "Purdue Athletics MBB",
-      "title": "Coach Katie Gearlds Media Session | Purdue Women's Basketball",
-      "url": "https://purduesports.com/news/2026/12/04/coach-katie-gearlds-media-session-purdue-womens-basketball-3",
-      "summary": "",
-      "date": "2026-12-04T19:58:24+00:00"
-    },
-    {
-      "id": "e83cc618a939",
-      "source": "Purdue Athletics MBB",
-      "title": "Omer Mayer Media Session | Purdue Men's Basketball",
-      "url": "https://purduesports.com/news/2026/12/04/omer-mayer-media-session-purdue-mens-basketball-4",
-      "summary": "",
-      "date": "2026-12-04T19:57:04+00:00"
     }
   ]
 }
