@@ -1,8 +1,48 @@
 {
   "team": "purdue-mbb",
-  "updated": "2026-12-11T15:35:31.698545+00:00",
+  "updated": "2026-12-12T07:58:25.265607+00:00",
   "count": 20,
   "items": [
+    {
+      "id": "567d036668e9",
+      "source": "Purdue Athletics MBB",
+      "title": "Purdue Takes Down #17 Tennessee 90-63 in Mackey Arena",
+      "url": "https://purduesports.com/news/2026/12/11/purdue-takes-down-17-tennessee-90-63-in-mackey-arena",
+      "summary": "",
+      "date": "2026-12-12T04:00:00+00:00"
+    },
+    {
+      "id": "23e0e33fcfaa",
+      "source": "Purdue Athletics MBB",
+      "title": "Head Coach Matt Painter Postgame Press Conference vs #17 Tennessee",
+      "url": "https://purduesports.com/news/2026/12/11/head-coach-matt-painter-postgame-press-conference-vs-17-tennessee",
+      "summary": "",
+      "date": "2026-12-12T03:43:41+00:00"
+    },
+    {
+      "id": "1e618c3ff317",
+      "source": "Purdue Athletics MBB",
+      "title": "Highlights: Purdue 90, #17 Tennessee 63",
+      "url": "https://purduesports.com/news/2026/12/11/highlights-purdue-90-17-tennessee-63",
+      "summary": "",
+      "date": "2026-12-12T03:08:55+00:00"
+    },
+    {
+      "id": "a6398ceb4240",
+      "source": "Purdue Athletics MBB",
+      "title": "Purdue MBB Win vs Tennessee Photo Gallery",
+      "url": "https://purduesports.com/news/2026/12/11/purdue-mbb-win-vs-tennessee-photo-gallery",
+      "summary": "",
+      "date": "2026-12-12T01:12:28+00:00"
+    },
+    {
+      "id": "e7f092a14f5b",
+      "source": "Purdue Athletics MBB",
+      "title": "#4 seed Purdue Falls in Regional Semifinals",
+      "url": "https://purduesports.com/news/2026/12/11/4-seed-purdue-falls-in-regional-semifinals",
+      "summary": "",
+      "date": "2026-12-11T22:24:00+00:00"
+    },
     {
       "id": "8bf4a52b9b18",
       "source": "Purdue Athletics MBB",
@@ -60,6 +100,14 @@
       "date": "2026-12-10T17:35:58+00:00"
     },
     {
+      "id": "7f25df7bf98f",
+      "source": "Purdue Athletics MBB",
+      "title": "Purdue MBB Highlights vs. Wisconsin",
+      "url": "https://purduesports.com/news/2026/12/09/purdue-mbb-highlights-vs-wisconsin",
+      "summary": "",
+      "date": "2026-12-09T05:24:05+00:00"
+    },
+    {
       "id": "7b1f366b00ff",
       "source": "Purdue Athletics MBB",
       "title": "Purdue Tops Wisconsin for Big Ten Road Win",
@@ -114,54 +162,6 @@
       "url": "https://purduesports.com/news/2026/12/05/purdue-drops-road-decision-at-iowa-state",
       "summary": "",
       "date": "2026-12-06T04:39:28+00:00"
-    },
-    {
-      "id": "54b782049b78",
-      "source": "Purdue Athletics MBB",
-      "title": "Purdue MBB Photo Gallery vs. Iowa State",
-      "url": "https://purduesports.com/news/2026/12/05/purdue-mbb-photo-gallery-vs-iowa-state",
-      "summary": "",
-      "date": "2026-12-06T04:30:55+00:00"
-    },
-    {
-      "id": "5718d7d8f023",
-      "source": "Purdue Athletics MBB",
-      "title": "Purdue's Record Season Ends in the Elite Eight",
-      "url": "https://purduesports.com/news/2026/12/05/purdues-record-season-ends-in-the-elite-eight",
-      "summary": "",
-      "date": "2026-12-06T03:33:53+00:00"
-    },
-    {
-      "id": "462e918751c7",
-      "source": "Purdue Athletics MBB",
-      "title": "#17 Purdue Puts 3 On Podium, Places 9th at CKLV",
-      "url": "https://purduesports.com/news/2026/12/05/17-purdue-puts-3-on-podium-places-9th-at-cklv",
-      "summary": "No. 2 Joey Blaze battled Nebraska's No. 5 Meyer Shapiro into overtime in the Cliff Keen Las Vegas finals.",
-      "date": "2026-12-06T02:13:41+00:00"
-    },
-    {
-      "id": "8416c913b5fa",
-      "source": "Purdue Athletics MBB",
-      "title": "Coach Dave Shondell Postgame Press Conference vs. EKU | Purdue Volleyball",
-      "url": "https://purduesports.com/news/2026/12/05/coach-dave-shondell-postgame-press-conference-vs-eku-purdue-volleyball",
-      "summary": "",
-      "date": "2026-12-06T01:03:15+00:00"
-    },
-    {
-      "id": "022cfba4e028",
-      "source": "Purdue Athletics MBB",
-      "title": "Kate Hansen and Dior Charles Postgame Press Conference vs. EKU | Purdue Volleyball",
-      "url": "https://purduesports.com/news/2026/12/05/kate-hansen-and-dior-charles-postgame-press-conference-vs-eku-purdue-volleyball",
-      "summary": "",
-      "date": "2026-12-06T01:00:52+00:00"
-    },
-    {
-      "id": "0edb9bfae49d",
-      "source": "Purdue Athletics MBB",
-      "title": "Purdue Sweeps Diving, Sprint Free, Relays in Win at Wisconsin",
-      "url": "https://purduesports.com/news/2026/12/05/purdue-sweeps-diving-sprint-free-relays-in-win-at-wisconsin",
-      "summary": "Lukas Biller resets freshman record in 1000 free again while winning the event",
-      "date": "2026-12-06T00:04:00+00:00"
     }
   ]
 }
