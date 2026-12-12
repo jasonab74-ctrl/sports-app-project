@@ -1,8 +1,24 @@
 {
   "team": "purdue-mbb",
-  "updated": "2026-12-12T07:58:25.265607+00:00",
+  "updated": "2026-12-12T23:48:32.291603+00:00",
   "count": 20,
   "items": [
+    {
+      "id": "922bb53f49b7",
+      "source": "Purdue Athletics MBB",
+      "title": "Wrestling Squad Goes Perfect 2-0 at Boilermaker Duals",
+      "url": "https://purduesports.com/news/2026/12/12/wrestling-squad-goes-perfect-2-0-at-boilermaker-duals",
+      "summary": "",
+      "date": "2026-12-12T21:58:29+00:00"
+    },
+    {
+      "id": "e9cdd7b462b8",
+      "source": "Purdue Athletics MBB",
+      "title": "Purdue Wraps 5-Game Homestand Sunday Against Eastern Illinois",
+      "url": "https://purduesports.com/news/2026/12/12/purdue-wraps-5-game-homestand-sunday-against-eastern-illinois",
+      "summary": "",
+      "date": "2026-12-12T17:03:40+00:00"
+    },
     {
       "id": "567d036668e9",
       "source": "Purdue Athletics MBB",
@@ -28,9 +44,9 @@
       "date": "2026-12-12T03:08:55+00:00"
     },
     {
-      "id": "a6398ceb4240",
+      "id": "1c4f12687641",
       "source": "Purdue Athletics MBB",
-      "title": "Purdue MBB Win vs Tennessee Photo Gallery",
+      "title": "Boilermakers Take Down #17 Tennessee Photo Gallery",
       "url": "https://purduesports.com/news/2026/12/11/purdue-mbb-win-vs-tennessee-photo-gallery",
       "summary": "",
       "date": "2026-12-12T01:12:28+00:00"
@@ -82,14 +98,6 @@
       "url": "https://purduesports.com/news/2026/12/10/players-postgame-press-conference-vs-central-michigan-purdue-womens-basketball",
       "summary": "",
       "date": "2026-12-10T18:43:17+00:00"
-    },
-    {
-      "id": "d09d63fd407c",
-      "source": "Purdue Athletics MBB",
-      "title": "Purdue Hosts #17 Tennessee in Friday Night Showdown",
-      "url": "https://purduesports.com/news/2026/12/10/purdue-hosts-17-tennessee-in-friday-night-showdown",
-      "summary": "",
-      "date": "2026-12-10T18:26:25+00:00"
     },
     {
       "id": "43963d0cd5f0",
@@ -154,14 +162,6 @@
       "url": "https://purduesports.com/news/2026/12/06/players-postgame-press-conference-vs-minnesota-purdue-womens-basketball",
       "summary": "",
       "date": "2026-12-06T22:13:48+00:00"
-    },
-    {
-      "id": "aeed111ae1af",
-      "source": "Purdue Athletics MBB",
-      "title": "Purdue Drops Road Decision at Iowa State",
-      "url": "https://purduesports.com/news/2026/12/05/purdue-drops-road-decision-at-iowa-state",
-      "summary": "",
-      "date": "2026-12-06T04:39:28+00:00"
     }
   ]
 }
