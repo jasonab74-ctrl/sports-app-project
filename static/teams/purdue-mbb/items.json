@@ -1,12 +1,20 @@
 {
   "team": "purdue-mbb",
-  "updated": "2026-12-12T23:48:32.291603+00:00",
+  "updated": "2026-12-13T11:15:46.149825+00:00",
   "count": 20,
   "items": [
     {
-      "id": "922bb53f49b7",
+      "id": "100942fa97a2",
       "source": "Purdue Athletics MBB",
-      "title": "Wrestling Squad Goes Perfect 2-0 at Boilermaker Duals",
+      "title": "Purdue Wrestling Duals vs CMU and Chattanooga",
+      "url": "https://purduesports.com/news/2026/12/12/purdue-wrestling-duals-vs-cmu-and-chattanooga",
+      "summary": "",
+      "date": "2026-12-13T00:44:32+00:00"
+    },
+    {
+      "id": "1e729c6215ed",
+      "source": "Purdue Athletics MBB",
+      "title": "Wrestling Sweeps Boilermaker Duals For First 7-0 Start in 20 Years",
       "url": "https://purduesports.com/news/2026/12/12/wrestling-squad-goes-perfect-2-0-at-boilermaker-duals",
       "summary": "",
       "date": "2026-12-12T21:58:29+00:00"
@@ -122,14 +130,6 @@
       "url": "https://purduesports.com/news/2026/12/09/purdue-tops-wisconsin-for-big-ten-road-win",
       "summary": "",
       "date": "2026-12-09T05:13:00+00:00"
-    },
-    {
-      "id": "eea130595a61",
-      "source": "Purdue Athletics MBB",
-      "title": "Purdue To Host Boilermaker Duals Tri-Meet on Saturday",
-      "url": "https://purduesports.com/news/2026/12/08/purdue-to-host-boilermaker-duals-tri-meet-on-saturday",
-      "summary": "The Boilermakers will host Chattanooga and Central Michigan in Holloway Gymnasium.",
-      "date": "2026-12-09T01:44:06+00:00"
     },
     {
       "id": "6194a4607493",
