@@ -1,8 +1,24 @@
 {
   "team": "purdue-mbb",
-  "updated": "2026-12-13T11:15:46.149825+00:00",
+  "updated": "2026-12-14T02:34:33.371985+00:00",
   "count": 20,
   "items": [
+    {
+      "id": "a53ead1de4d3",
+      "source": "Purdue Athletics MBB",
+      "title": "Highlights: Purdue 86, EIU 45 | Purdue Women's Basketball",
+      "url": "https://purduesports.com/news/2026/12/13/highlights-purdue-86-eiu-45-purdue-womens-basketball",
+      "summary": "",
+      "date": "2026-12-13T19:01:57+00:00"
+    },
+    {
+      "id": "ce4189843793",
+      "source": "Purdue Athletics MBB",
+      "title": "Purdue Races Past Panthers",
+      "url": "https://purduesports.com/news/2026/12/13/purdue-races-past-panthers",
+      "summary": "",
+      "date": "2026-12-13T18:08:47+00:00"
+    },
     {
       "id": "100942fa97a2",
       "source": "Purdue Athletics MBB",
@@ -146,22 +162,6 @@
       "url": "https://purduesports.com/news/2026/12/08/8-boilermakers-earn-all-big-ten-honors",
       "summary": "",
       "date": "2026-12-08T18:00:00+00:00"
-    },
-    {
-      "id": "abf82b8a9716",
-      "source": "Purdue Athletics MBB",
-      "title": "Coach Katie Gearlds Postgame Press Conference vs. Minnesota | Purdue Women's Basketball",
-      "url": "https://purduesports.com/news/2026/12/06/coach-katie-gearlds-postgame-press-conference-vs-minnesota-purdue-womens-basketball",
-      "summary": "",
-      "date": "2026-12-06T22:15:27+00:00"
-    },
-    {
-      "id": "cad3d2e489b0",
-      "source": "Purdue Athletics MBB",
-      "title": "Players' Postgame Press Conference vs. Minnesota | Purdue Women's Basketball",
-      "url": "https://purduesports.com/news/2026/12/06/players-postgame-press-conference-vs-minnesota-purdue-womens-basketball",
-      "summary": "",
-      "date": "2026-12-06T22:13:48+00:00"
     }
   ]
 }
