@@ -1,8 +1,24 @@
 {
   "team": "purdue-mbb",
-  "updated": "2026-12-14T02:34:33.371985+00:00",
+  "updated": "2026-12-14T18:20:46.891702+00:00",
   "count": 20,
   "items": [
+    {
+      "id": "fe2b80daa008",
+      "source": "Purdue Athletics MBB",
+      "title": "Watson Joins Purdue as Co-Defensive Coordinator/Defensive Backs Coach",
+      "url": "https://purduesports.com/news/2026/12/14/watson-joins-purdue-as-co-defensive-coordinatordefensive-backs-coach",
+      "summary": "",
+      "date": "2026-12-14T15:00:00+00:00"
+    },
+    {
+      "id": "7f7d91f9d361",
+      "source": "Purdue Athletics MBB",
+      "title": "The Purdue cinematic movie vs. Tennessee",
+      "url": "https://purduesports.com/news/2026/12/13/the-purdue-cinematic-movie-vs-tennessee",
+      "summary": "",
+      "date": "2026-12-14T01:53:58+00:00"
+    },
     {
       "id": "a53ead1de4d3",
       "source": "Purdue Athletics MBB",
@@ -34,14 +50,6 @@
       "url": "https://purduesports.com/news/2026/12/12/wrestling-squad-goes-perfect-2-0-at-boilermaker-duals",
       "summary": "",
       "date": "2026-12-12T21:58:29+00:00"
-    },
-    {
-      "id": "e9cdd7b462b8",
-      "source": "Purdue Athletics MBB",
-      "title": "Purdue Wraps 5-Game Homestand Sunday Against Eastern Illinois",
-      "url": "https://purduesports.com/news/2026/12/12/purdue-wraps-5-game-homestand-sunday-against-eastern-illinois",
-      "summary": "",
-      "date": "2026-12-12T17:03:40+00:00"
     },
     {
       "id": "567d036668e9",
@@ -154,14 +162,6 @@
       "url": "https://purduesports.com/news/2026/12/08/10-boilermakers-in-the-mix-as-winter-nationals-return-to-midland",
       "summary": "USA Diving Winter Nationals to feature individual events Dec. 11-13 and synchro Dec. 14-15.",
       "date": "2026-12-08T22:46:45+00:00"
-    },
-    {
-      "id": "8c4cd347d305",
-      "source": "Purdue Athletics MBB",
-      "title": "8 Boilermakers Earn All-Big Ten Honors",
-      "url": "https://purduesports.com/news/2026/12/08/8-boilermakers-earn-all-big-ten-honors",
-      "summary": "",
-      "date": "2026-12-08T18:00:00+00:00"
     }
   ]
 }
