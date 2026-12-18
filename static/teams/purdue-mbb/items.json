@@ -1,8 +1,16 @@
 {
   "team": "purdue-mbb",
-  "updated": "2026-12-17T22:38:09.907754+00:00",
+  "updated": "2026-12-18T01:53:52.835869+00:00",
   "count": 20,
   "items": [
+    {
+      "id": "dbcf758be75e",
+      "source": "Purdue Athletics MBB",
+      "title": "Head Coach Matt Painter Media Session | Colorado Preview",
+      "url": "https://purduesports.com/news/2026/12/17/head-coach-matt-painter-media-session-colorado-preview",
+      "summary": "",
+      "date": "2026-12-17T20:29:51+00:00"
+    },
     {
       "id": "cabfe9616a26",
       "source": "Purdue Athletics MBB",
@@ -154,14 +162,6 @@
       "url": "https://purduesports.com/news/2026/12/10/head-coach-matt-painter-media-session-tennessee-preview",
       "summary": "",
       "date": "2026-12-10T23:08:42+00:00"
-    },
-    {
-      "id": "e42ea7ffde40",
-      "source": "Purdue Athletics MBB",
-      "title": "Boilermakers Win vs Central Michigan Photo Gallery",
-      "url": "https://purduesports.com/news/2026/12/10/boilermakers-win-vs-central-michigan-photo-gallery",
-      "summary": "",
-      "date": "2026-12-10T19:58:51+00:00"
     }
   ]
 }
