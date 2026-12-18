@@ -1,8 +1,32 @@
 {
   "team": "purdue-mbb",
-  "updated": "2026-12-18T19:26:42.534330+00:00",
+  "updated": "2026-12-18T22:58:03.607108+00:00",
   "count": 20,
   "items": [
+    {
+      "id": "84671b995208",
+      "source": "Purdue Athletics MBB",
+      "title": "Introducing Defensive Coordinator Todd Graham | Purdue Football",
+      "url": "https://purduesports.com/news/2026/12/18/introducing-defensive-coordinator-todd-graham-purdue-football",
+      "summary": "",
+      "date": "2026-12-18T19:39:53+00:00"
+    },
+    {
+      "id": "dbb1211b672e",
+      "source": "Purdue Athletics MBB",
+      "title": "Boilers to Battle Bucknell, Hofstra in Sunday Road Tri-Meet",
+      "url": "https://purduesports.com/news/2026/12/18/boilers-to-battle-bucknell-hofstra-in-sunday-road-tri-meet",
+      "summary": "Purdue looks to finish undefeated in non-conference action for the first time since the 2006-07 season.",
+      "date": "2026-12-18T18:42:40+00:00"
+    },
+    {
+      "id": "60de08068db5",
+      "source": "Purdue Athletics MBB",
+      "title": "Bolton Returns as Purdue's Ops & Quality Control Lead",
+      "url": "https://purduesports.com/news/2026/12/18/bolton-returns-as-purdues-ops-and-quality-control-lead",
+      "summary": "All-time record holder in stolen bases joins coaching staff at Alexander",
+      "date": "2026-12-18T17:57:26+00:00"
+    },
     {
       "id": "4af58a100f1d",
       "source": "Purdue Athletics MBB",
@@ -138,30 +162,6 @@
       "url": "https://purduesports.com/news/2026/12/11/purdue-takes-down-17-tennessee-90-63-in-mackey-arena",
       "summary": "",
       "date": "2026-12-12T04:00:00+00:00"
-    },
-    {
-      "id": "23e0e33fcfaa",
-      "source": "Purdue Athletics MBB",
-      "title": "Head Coach Matt Painter Postgame Press Conference vs #17 Tennessee",
-      "url": "https://purduesports.com/news/2026/12/11/head-coach-matt-painter-postgame-press-conference-vs-17-tennessee",
-      "summary": "",
-      "date": "2026-12-12T03:43:41+00:00"
-    },
-    {
-      "id": "1e618c3ff317",
-      "source": "Purdue Athletics MBB",
-      "title": "Highlights: Purdue 90, #17 Tennessee 63",
-      "url": "https://purduesports.com/news/2026/12/11/highlights-purdue-90-17-tennessee-63",
-      "summary": "",
-      "date": "2026-12-12T03:08:55+00:00"
-    },
-    {
-      "id": "1c4f12687641",
-      "source": "Purdue Athletics MBB",
-      "title": "Boilermakers Take Down #17 Tennessee Photo Gallery",
-      "url": "https://purduesports.com/news/2026/12/11/purdue-mbb-win-vs-tennessee-photo-gallery",
-      "summary": "",
-      "date": "2026-12-12T01:12:28+00:00"
     }
   ]
 }
