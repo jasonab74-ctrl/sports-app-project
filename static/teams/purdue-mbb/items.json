@@ -1,8 +1,24 @@
 {
   "team": "purdue-mbb",
-  "updated": "2026-12-18T14:37:22.821520+00:00",
+  "updated": "2026-12-18T19:26:42.534330+00:00",
   "count": 20,
   "items": [
+    {
+      "id": "4af58a100f1d",
+      "source": "Purdue Athletics MBB",
+      "title": "Purdue Heads to Dayton for First True Road Game of the Year",
+      "url": "https://purduesports.com/news/2026/12/18/purdue-heads-to-dayton-for-first-true-road-game-of-the-year",
+      "summary": "",
+      "date": "2026-12-18T16:35:00+00:00"
+    },
+    {
+      "id": "601f2eb86e7e",
+      "source": "Purdue Athletics MBB",
+      "title": "Purdue Basketball Heads to the Indy Classic",
+      "url": "https://purduesports.com/news/2026/12/18/purdue-basketball-heads-to-the-indy-classic",
+      "summary": "",
+      "date": "2026-12-18T15:05:46+00:00"
+    },
     {
       "id": "dbcf758be75e",
       "source": "Purdue Athletics MBB",
@@ -146,22 +162,6 @@
       "url": "https://purduesports.com/news/2026/12/11/purdue-mbb-win-vs-tennessee-photo-gallery",
       "summary": "",
       "date": "2026-12-12T01:12:28+00:00"
-    },
-    {
-      "id": "e7f092a14f5b",
-      "source": "Purdue Athletics MBB",
-      "title": "#4 seed Purdue Falls in Regional Semifinals",
-      "url": "https://purduesports.com/news/2026/12/11/4-seed-purdue-falls-in-regional-semifinals",
-      "summary": "",
-      "date": "2026-12-11T22:24:00+00:00"
-    },
-    {
-      "id": "8bf4a52b9b18",
-      "source": "Purdue Athletics MBB",
-      "title": "Head Coach Matt Painter Media Session | Tennessee Preview",
-      "url": "https://purduesports.com/news/2026/12/10/head-coach-matt-painter-media-session-tennessee-preview",
-      "summary": "",
-      "date": "2026-12-10T23:08:42+00:00"
     }
   ]
 }
