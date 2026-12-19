@@ -1,8 +1,16 @@
 {
   "team": "purdue-mbb",
-  "updated": "2026-12-19T20:48:11.178752+00:00",
+  "updated": "2026-12-19T23:41:04.078262+00:00",
   "count": 20,
   "items": [
+    {
+      "id": "77f404ea5af2",
+      "source": "Purdue Athletics MBB",
+      "title": "Purdue Falls on the Road at Dayton",
+      "url": "https://purduesports.com/news/2026/12/19/purdue-falls-on-the-road-at-dayton",
+      "summary": "",
+      "date": "2026-12-19T20:20:27+00:00"
+    },
     {
       "id": "84671b995208",
       "source": "Purdue Athletics MBB",
@@ -154,14 +162,6 @@
       "url": "https://purduesports.com/news/2026/12/12/wrestling-squad-goes-perfect-2-0-at-boilermaker-duals",
       "summary": "",
       "date": "2026-12-12T21:58:29+00:00"
-    },
-    {
-      "id": "567d036668e9",
-      "source": "Purdue Athletics MBB",
-      "title": "Purdue Takes Down #17 Tennessee 90-63 in Mackey Arena",
-      "url": "https://purduesports.com/news/2026/12/11/purdue-takes-down-17-tennessee-90-63-in-mackey-arena",
-      "summary": "",
-      "date": "2026-12-12T04:00:00+00:00"
     }
   ]
 }
