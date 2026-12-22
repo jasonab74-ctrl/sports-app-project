@@ -1,8 +1,48 @@
 {
   "team": "purdue-mbb",
-  "updated": "2026-12-22T00:55:14.704618+00:00",
+  "updated": "2026-12-22T07:15:01.731062+00:00",
   "count": 20,
   "items": [
+    {
+      "id": "a981d57c64c0",
+      "source": "Purdue Athletics MBB",
+      "title": "22 Three-Pointers Leads Purdue Past California Baptist",
+      "url": "https://purduesports.com/news/2026/12/21/22-three-pointers-leads-purdue-past-california-baptist",
+      "summary": "",
+      "date": "2026-12-22T01:50:00+00:00"
+    },
+    {
+      "id": "522d3040d0b0",
+      "source": "Purdue Athletics MBB",
+      "title": "Coach Matt Painter Postgame Press Conference vs. Cal Baptist | Purdue Men's Basketball",
+      "url": "https://purduesports.com/news/2026/12/21/coach-matt-painter-postgame-press-conference-vs-cal-baptist-purdue-mens-basketball",
+      "summary": "",
+      "date": "2026-12-22T01:43:06+00:00"
+    },
+    {
+      "id": "6275d57e3728",
+      "source": "Purdue Athletics MBB",
+      "title": "Highlights: Purdue 108, CBU 70",
+      "url": "https://purduesports.com/news/2026/12/21/highlights-purdue-108-cbu-70",
+      "summary": "",
+      "date": "2026-12-22T01:33:55+00:00"
+    },
+    {
+      "id": "f21b08e60056",
+      "source": "Purdue Athletics MBB",
+      "title": "Players' Postgame Press Conference vs. Cal Baptist | Purdue Men's Basketball",
+      "url": "https://purduesports.com/news/2026/12/21/players-postgame-press-conference-vs-cal-baptist-purdue-mens-basketball",
+      "summary": "",
+      "date": "2026-12-22T01:22:37+00:00"
+    },
+    {
+      "id": "c42534a5c421",
+      "source": "Purdue Athletics MBB",
+      "title": "Purdue MBB Photo Gallery vs. CBU",
+      "url": "https://purduesports.com/news/2026/12/21/purdue-mbb-photo-gallery-vs-cbu",
+      "summary": "",
+      "date": "2026-12-22T01:10:56+00:00"
+    },
     {
       "id": "65d1fbb50c06",
       "source": "Purdue Athletics MBB",
@@ -122,46 +162,6 @@
       "url": "https://purduesports.com/news/2026/12/16/higbie-claims-4th-b1g-weekly-honor-after-2-medals-at-nationals",
       "summary": "Higbie is the 4th Boilermaker to be a 4-time Big Ten Diver of the Week before the holiday break",
       "date": "2026-12-16T21:07:00+00:00"
-    },
-    {
-      "id": "a85acd900e52",
-      "source": "Purdue Athletics MBB",
-      "title": "Wills Wins Synchro Gold to Cap Winter Nationals",
-      "url": "https://purduesports.com/news/2026/12/15/wills-wins-synchro-gold-to-cap-winter-nationals",
-      "summary": "Boilermakers win 5 medals in Midland, including 1 of each color",
-      "date": "2026-12-15T22:02:00+00:00"
-    },
-    {
-      "id": "70f94e3eba4f",
-      "source": "Purdue Athletics MBB",
-      "title": "Bookbinder Tabbed to Coach Boilermaker Linebackers",
-      "url": "https://purduesports.com/news/2026/12/15/bookbinder-tabbed-to-coach-boilermaker-linebackers",
-      "summary": "",
-      "date": "2026-12-15T18:04:38+00:00"
-    },
-    {
-      "id": "3dc1c07f87f3",
-      "source": "Purdue Athletics MBB",
-      "title": "The Tennessee Movie | Purdue Men's Basketball",
-      "url": "https://purduesports.com/news/2026/12/14/the-tennessee-movie-purdue-mens-basketball",
-      "summary": "",
-      "date": "2026-12-14T22:00:10+00:00"
-    },
-    {
-      "id": "fe2b80daa008",
-      "source": "Purdue Athletics MBB",
-      "title": "Watson Joins Purdue as Co-Defensive Coordinator/Defensive Backs Coach",
-      "url": "https://purduesports.com/news/2026/12/14/watson-joins-purdue-as-co-defensive-coordinatordefensive-backs-coach",
-      "summary": "",
-      "date": "2026-12-14T15:00:00+00:00"
-    },
-    {
-      "id": "7f7d91f9d361",
-      "source": "Purdue Athletics MBB",
-      "title": "The Purdue cinematic movie vs. Tennessee",
-      "url": "https://purduesports.com/news/2026/12/13/the-purdue-cinematic-movie-vs-tennessee",
-      "summary": "",
-      "date": "2026-12-14T01:53:58+00:00"
     }
   ]
 }
