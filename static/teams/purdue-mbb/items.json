@@ -1,8 +1,24 @@
 {
   "team": "purdue-mbb",
-  "updated": "2026-12-21T18:03:45.291694+00:00",
+  "updated": "2026-12-22T00:55:14.704618+00:00",
   "count": 20,
   "items": [
+    {
+      "id": "65d1fbb50c06",
+      "source": "Purdue Athletics MBB",
+      "title": "Purdue Closes Non-Conference Slate Tuesday Against Western Michigan",
+      "url": "https://purduesports.com/news/2026/12/21/purdue-closes-non-conference-slate-tuesday-against-western-michigan",
+      "summary": "",
+      "date": "2026-12-21T17:15:25+00:00"
+    },
+    {
+      "id": "1e301146276e",
+      "source": "Purdue Athletics MBB",
+      "title": "#21 Purdue Puts 3 in Finals at Kent State Holiday Classic Open",
+      "url": "https://purduesports.com/news/2026/12/21/21-purdue-puts-3-in-finals-at-kent-state-holiday-classic-open",
+      "summary": "Gavin Brown, Ty Henderson and Tylin Thrine all earned runner-up finishes at the Kent State Holiday Classic Open.",
+      "date": "2026-12-21T15:48:21+00:00"
+    },
     {
       "id": "9c24e3ae5c2d",
       "source": "Purdue Athletics MBB",
@@ -58,14 +74,6 @@
       "url": "https://purduesports.com/news/2026/12/18/introducing-defensive-coordinator-todd-graham-purdue-football",
       "summary": "",
       "date": "2026-12-18T19:39:53+00:00"
-    },
-    {
-      "id": "dbb1211b672e",
-      "source": "Purdue Athletics MBB",
-      "title": "Boilers to Battle Bucknell, Hofstra in Sunday Road Tri-Meet",
-      "url": "https://purduesports.com/news/2026/12/18/boilers-to-battle-bucknell-hofstra-in-sunday-road-tri-meet",
-      "summary": "Purdue looks to finish undefeated in non-conference action for the first time since the 2006-07 season.",
-      "date": "2026-12-18T18:42:40+00:00"
     },
     {
       "id": "60de08068db5",
@@ -154,14 +162,6 @@
       "url": "https://purduesports.com/news/2026/12/13/the-purdue-cinematic-movie-vs-tennessee",
       "summary": "",
       "date": "2026-12-14T01:53:58+00:00"
-    },
-    {
-      "id": "a53ead1de4d3",
-      "source": "Purdue Athletics MBB",
-      "title": "Highlights: Purdue 86, EIU 45 | Purdue Women's Basketball",
-      "url": "https://purduesports.com/news/2026/12/13/highlights-purdue-86-eiu-45-purdue-womens-basketball",
-      "summary": "",
-      "date": "2026-12-13T19:01:57+00:00"
     }
   ]
 }
