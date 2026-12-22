@@ -1,6 +1,6 @@
 {
   "team": "purdue-mbb",
-  "updated": "2026-12-22T15:11:41.321353+00:00",
+  "updated": "2026-12-22T20:56:22.036550+00:00",
   "count": 20,
   "items": [
     {
@@ -66,14 +66,6 @@
       "url": "https://purduesports.com/news/2026/12/20/boilers-buckle-bucknell-house-hofstra-to-finish-perfect-in-non-conference",
       "summary": "Purdue finishes 9-0 in non-conference action after a sweep to ring in the holidays.",
       "date": "2026-12-20T21:49:21+00:00"
-    },
-    {
-      "id": "d74cba38a0b8",
-      "source": "Purdue Athletics MBB",
-      "title": "Purdue Closes Out Non-Con Play Monday in Mackey Arena",
-      "url": "https://purduesports.com/news/2026/12/20/purdue-closes-out-non-con-play-monday-in-mackey-arena",
-      "summary": "",
-      "date": "2026-12-20T19:22:11+00:00"
     },
     {
       "id": "2a3c61610668",
@@ -162,6 +154,14 @@
       "url": "https://purduesports.com/news/2026/12/16/higbie-claims-4th-b1g-weekly-honor-after-2-medals-at-nationals",
       "summary": "Higbie is the 4th Boilermaker to be a 4-time Big Ten Diver of the Week before the holiday break",
       "date": "2026-12-16T21:07:00+00:00"
+    },
+    {
+      "id": "a85acd900e52",
+      "source": "Purdue Athletics MBB",
+      "title": "Wills Wins Synchro Gold to Cap Winter Nationals",
+      "url": "https://purduesports.com/news/2026/12/15/wills-wins-synchro-gold-to-cap-winter-nationals",
+      "summary": "Boilermakers win 5 medals in Midland, including 1 of each color",
+      "date": "2026-12-15T22:02:00+00:00"
     }
   ]
 }
