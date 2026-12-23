@@ -1,8 +1,16 @@
 {
   "team": "purdue-mbb",
-  "updated": "2026-12-23T15:00:59.770899+00:00",
+  "updated": "2026-12-23T20:49:35.940018+00:00",
   "count": 20,
   "items": [
+    {
+      "id": "3164e3519fea",
+      "source": "Purdue Athletics MBB",
+      "title": "Introducing Co-Defensive Coordinator (Defensive Backs) Tre Watson | Purdue Football",
+      "url": "https://purduesports.com/news/2026/12/23/introducing-co-defensive-coordinator-defensive-backs-tre-watson-purdue-football",
+      "summary": "",
+      "date": "2026-12-23T19:26:21+00:00"
+    },
     {
       "id": "04077be6d414",
       "source": "Purdue Athletics MBB",
@@ -154,14 +162,6 @@
       "url": "https://purduesports.com/news/2026/12/17/head-coach-matt-painter-media-session-colorado-preview",
       "summary": "",
       "date": "2026-12-17T20:29:51+00:00"
-    },
-    {
-      "id": "b1d4d5d935e9",
-      "source": "Purdue Athletics MBB",
-      "title": "Brian Hardin to Join Purdue as Deputy Athletics Director",
-      "url": "https://purduesports.com/news/2026/12/17/brian-hardin-to-join-purdue-as-deputy-athletics-director",
-      "summary": "",
-      "date": "2026-12-17T15:56:00+00:00"
     }
   ]
 }
