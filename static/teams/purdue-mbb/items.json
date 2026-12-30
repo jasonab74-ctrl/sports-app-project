@@ -1,8 +1,24 @@
 {
   "team": "purdue-mbb",
-  "updated": "2026-12-30T03:12:22.965696+00:00",
+  "updated": "2026-12-30T11:02:04.365111+00:00",
   "count": 20,
   "items": [
+    {
+      "id": "7072e677cd0e",
+      "source": "Purdue Athletics MBB",
+      "title": "Highlights: Purdue 70, Penn State 59 | Purdue Women's Basketball",
+      "url": "https://purduesports.com/news/2026/12/29/highlights-purdue-70-penn-state-59-purdue-womens-basketball",
+      "summary": "",
+      "date": "2026-12-30T01:16:10+00:00"
+    },
+    {
+      "id": "7f7d64f05dd7",
+      "source": "Purdue Athletics MBB",
+      "title": "Big First Quarter Leads Purdue to B1G Road Win at Penn State",
+      "url": "https://purduesports.com/news/2026/12/29/big-first-quarter-leads-purdue-to-b1g-road-win-at-penn-state",
+      "summary": "",
+      "date": "2026-12-30T01:08:42+00:00"
+    },
     {
       "id": "8be457854945",
       "source": "Purdue Athletics MBB",
@@ -146,22 +162,6 @@
       "url": "https://purduesports.com/news/2026/12/18/introducing-defensive-coordinator-todd-graham-purdue-football",
       "summary": "",
       "date": "2026-12-18T19:39:53+00:00"
-    },
-    {
-      "id": "60de08068db5",
-      "source": "Purdue Athletics MBB",
-      "title": "Bolton Returns as Purdue's Ops & Quality Control Lead",
-      "url": "https://purduesports.com/news/2026/12/18/bolton-returns-as-purdues-ops-and-quality-control-lead",
-      "summary": "All-time record holder in stolen bases joins coaching staff at Alexander",
-      "date": "2026-12-18T17:57:26+00:00"
-    },
-    {
-      "id": "601f2eb86e7e",
-      "source": "Purdue Athletics MBB",
-      "title": "Purdue Basketball Heads to the Indy Classic",
-      "url": "https://purduesports.com/news/2026/12/18/purdue-basketball-heads-to-the-indy-classic",
-      "summary": "",
-      "date": "2026-12-18T15:05:46+00:00"
     }
   ]
 }
