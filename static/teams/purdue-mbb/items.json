@@ -1,6 +1,6 @@
 {
   "team": "purdue-mbb",
-  "updated": "2026-12-30T11:02:04.365111+00:00",
+  "updated": "2026-12-30T18:37:31.511307+00:00",
   "count": 20,
   "items": [
     {
@@ -18,14 +18,6 @@
       "url": "https://purduesports.com/news/2026/12/29/big-first-quarter-leads-purdue-to-b1g-road-win-at-penn-state",
       "summary": "",
       "date": "2026-12-30T01:08:42+00:00"
-    },
-    {
-      "id": "8be457854945",
-      "source": "Purdue Athletics MBB",
-      "title": "Purdue Heads to Penn State for B1G Road Opener Tuesday",
-      "url": "https://purduesports.com/news/2026/12/28/purdue-heads-to-penn-state-for-b1g-road-opener-tuesday",
-      "summary": "",
-      "date": "2026-12-28T14:40:00+00:00"
     },
     {
       "id": "3164e3519fea",
@@ -162,6 +154,14 @@
       "url": "https://purduesports.com/news/2026/12/18/introducing-defensive-coordinator-todd-graham-purdue-football",
       "summary": "",
       "date": "2026-12-18T19:39:53+00:00"
+    },
+    {
+      "id": "60de08068db5",
+      "source": "Purdue Athletics MBB",
+      "title": "Bolton Returns as Purdue's Ops & Quality Control Lead",
+      "url": "https://purduesports.com/news/2026/12/18/bolton-returns-as-purdues-ops-and-quality-control-lead",
+      "summary": "All-time record holder in stolen bases joins coaching staff at Alexander",
+      "date": "2026-12-18T17:57:26+00:00"
     }
   ]
 }
