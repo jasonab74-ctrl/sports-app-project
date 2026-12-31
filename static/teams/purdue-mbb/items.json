@@ -1,8 +1,32 @@
 {
   "team": "purdue-mbb",
-  "updated": "2026-12-31T00:15:24.605318+00:00",
+  "updated": "2026-12-31T06:59:46.406533+00:00",
   "count": 20,
   "items": [
+    {
+      "id": "5a5232e88485",
+      "source": "Purdue Athletics MBB",
+      "title": "Purdue MBB Highlights vs. USC",
+      "url": "https://purduesports.com/news/2026/12/30/purdue-mbb-highlights-vs-usc-1",
+      "summary": "",
+      "date": "2026-12-31T02:11:01+00:00"
+    },
+    {
+      "id": "f4d08fe4d910",
+      "source": "Purdue Athletics MBB",
+      "title": "Head Coach Matt Painter Postgame Press Conference vs USC",
+      "url": "https://purduesports.com/news/2026/12/30/head-coach-matt-painter-postgame-press-conference-vs-usc",
+      "summary": "",
+      "date": "2026-12-31T02:04:31+00:00"
+    },
+    {
+      "id": "e09a23b7bf31",
+      "source": "Purdue Athletics MBB",
+      "title": "Purdue Outlasts #15 USC 81-76",
+      "url": "https://purduesports.com/news/2026/12/30/purdue-outlasts-15-usc-81-76",
+      "summary": "",
+      "date": "2026-12-31T02:00:00+00:00"
+    },
     {
       "id": "7072e677cd0e",
       "source": "Purdue Athletics MBB",
@@ -138,30 +162,6 @@
       "url": "https://purduesports.com/news/2026/12/19/highlights-purdue-77-colorado-70",
       "summary": "",
       "date": "2026-12-20T01:18:13+00:00"
-    },
-    {
-      "id": "77f404ea5af2",
-      "source": "Purdue Athletics MBB",
-      "title": "Purdue Falls on the Road at Dayton",
-      "url": "https://purduesports.com/news/2026/12/19/purdue-falls-on-the-road-at-dayton",
-      "summary": "",
-      "date": "2026-12-19T20:20:27+00:00"
-    },
-    {
-      "id": "84671b995208",
-      "source": "Purdue Athletics MBB",
-      "title": "Introducing Defensive Coordinator Todd Graham | Purdue Football",
-      "url": "https://purduesports.com/news/2026/12/18/introducing-defensive-coordinator-todd-graham-purdue-football",
-      "summary": "",
-      "date": "2026-12-18T19:39:53+00:00"
-    },
-    {
-      "id": "60de08068db5",
-      "source": "Purdue Athletics MBB",
-      "title": "Bolton Returns as Purdue's Ops & Quality Control Lead",
-      "url": "https://purduesports.com/news/2026/12/18/bolton-returns-as-purdues-ops-and-quality-control-lead",
-      "summary": "All-time record holder in stolen bases joins coaching staff at Alexander",
-      "date": "2026-12-18T17:57:26+00:00"
     }
   ]
 }
