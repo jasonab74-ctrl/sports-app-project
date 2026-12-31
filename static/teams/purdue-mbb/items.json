@@ -1,8 +1,16 @@
 {
   "team": "purdue-mbb",
-  "updated": "2026-12-31T06:59:46.406533+00:00",
+  "updated": "2026-12-31T15:10:42.260923+00:00",
   "count": 20,
   "items": [
+    {
+      "id": "eb4d2c5878d3",
+      "source": "Purdue Athletics MBB",
+      "title": "Purdue Hosts #2 Michigan on New Year's Day",
+      "url": "https://purduesports.com/news/2026/12/31/purdue-hosts-2-michigan-on-new-years-day",
+      "summary": "",
+      "date": "2026-12-31T14:47:00+00:00"
+    },
     {
       "id": "5a5232e88485",
       "source": "Purdue Athletics MBB",
@@ -154,14 +162,6 @@
       "url": "https://purduesports.com/news/2026/12/19/purdue-wins-3rd-straight-defeating-colorado-77-70-in-gainbridge",
       "summary": "",
       "date": "2026-12-20T01:44:19+00:00"
-    },
-    {
-      "id": "5d73e78e17a3",
-      "source": "Purdue Athletics MBB",
-      "title": "Highlights: Purdue 77, Colorado 70",
-      "url": "https://purduesports.com/news/2026/12/19/highlights-purdue-77-colorado-70",
-      "summary": "",
-      "date": "2026-12-20T01:18:13+00:00"
     }
   ]
 }
