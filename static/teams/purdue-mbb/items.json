@@ -1,8 +1,24 @@
 {
   "team": "purdue-mbb",
-  "updated": "2027-01-01T17:52:56.974912+00:00",
+  "updated": "2027-01-01T23:08:50.410594+00:00",
   "count": 20,
   "items": [
+    {
+      "id": "be3ea4f27772",
+      "source": "Purdue Athletics MBB",
+      "title": "Coach Katie Gearlds Postgame Press Conference vs. #2 Michigan | Purdue Women's Baketball",
+      "url": "https://purduesports.com/news/2027/01/01/coach-katie-gearlds-postgame-press-conference-vs-2-michigan-purdue-womens-baketball",
+      "summary": "",
+      "date": "2027-01-01T20:05:26+00:00"
+    },
+    {
+      "id": "213fe3be94ed",
+      "source": "Purdue Athletics MBB",
+      "title": "Players' Postgame Press Conference vs. #2 Michigan | Purdue Women's Basketball",
+      "url": "https://purduesports.com/news/2027/01/01/players-postgame-press-conference-vs-2-michigan-purdue-womens-basketball",
+      "summary": "",
+      "date": "2027-01-01T19:55:39+00:00"
+    },
     {
       "id": "eb4d2c5878d3",
       "source": "Purdue Athletics MBB",
@@ -146,22 +162,6 @@
       "url": "https://purduesports.com/news/2026/12/20/boilers-buckle-bucknell-house-hofstra-to-finish-perfect-in-non-conference",
       "summary": "Purdue finishes 9-0 in non-conference action after a sweep to ring in the holidays.",
       "date": "2026-12-20T21:49:21+00:00"
-    },
-    {
-      "id": "2a3c61610668",
-      "source": "Purdue Athletics MBB",
-      "title": "Purdue Postgame Press Conference vs. Colorado",
-      "url": "https://purduesports.com/news/2026/12/19/colorado",
-      "summary": "",
-      "date": "2026-12-20T02:12:49+00:00"
-    },
-    {
-      "id": "f5ec6086b50d",
-      "source": "Purdue Athletics MBB",
-      "title": "Purdue Wins 3rd-Straight Defeating Colorado 77-70 in Gainbridge",
-      "url": "https://purduesports.com/news/2026/12/19/purdue-wins-3rd-straight-defeating-colorado-77-70-in-gainbridge",
-      "summary": "",
-      "date": "2026-12-20T01:44:19+00:00"
     }
   ]
 }
