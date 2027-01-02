@@ -1,6 +1,6 @@
 {
   "team": "purdue-mbb",
-  "updated": "2027-01-02T11:01:21.063106+00:00",
+  "updated": "2027-01-02T17:29:03.988391+00:00",
   "count": 20,
   "items": [
     {
@@ -18,14 +18,6 @@
       "url": "https://purduesports.com/news/2027/01/01/players-postgame-press-conference-vs-2-michigan-purdue-womens-basketball",
       "summary": "",
       "date": "2027-01-01T19:55:39+00:00"
-    },
-    {
-      "id": "eb4d2c5878d3",
-      "source": "Purdue Athletics MBB",
-      "title": "Purdue Hosts #2 Michigan on New Year's Day",
-      "url": "https://purduesports.com/news/2026/12/31/purdue-hosts-2-michigan-on-new-years-day",
-      "summary": "",
-      "date": "2026-12-31T14:47:00+00:00"
     },
     {
       "id": "5a5232e88485",
@@ -162,6 +154,14 @@
       "url": "https://purduesports.com/news/2026/12/20/boilers-buckle-bucknell-house-hofstra-to-finish-perfect-in-non-conference",
       "summary": "Purdue finishes 9-0 in non-conference action after a sweep to ring in the holidays.",
       "date": "2026-12-20T21:49:21+00:00"
+    },
+    {
+      "id": "2a3c61610668",
+      "source": "Purdue Athletics MBB",
+      "title": "Purdue Postgame Press Conference vs. Colorado",
+      "url": "https://purduesports.com/news/2026/12/19/colorado",
+      "summary": "",
+      "date": "2026-12-20T02:12:49+00:00"
     }
   ]
 }
